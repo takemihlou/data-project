@@ -1,0 +1,8 @@
+feature
+usual_speed_this_hour
+usual_speed_all_day
+speed_last_hour
+speed_class
+n_obs_all_day
+city_speed_last_hour
+n_obs_this_hour

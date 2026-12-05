@@ -1,0 +1,7 @@
+,points,removed,% of raw
+raw,24518807,0,100.0
+after_duplicates,24174994,343813,98.6
+after_bbox,24174397,597,98.6
+after_link_match,24174397,0,98.6
+after_max_speed,24171121,3276,98.58
+after_long_stops,23721152,449969,96.75
